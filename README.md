@@ -38,6 +38,8 @@ Each product documents its capture sources and offers still images.
 | **[NorviOS](https://github.com/spencernorton/norvi-os)** | Reversible Ubuntu and GNOME customizations, from the boot splash to the desktop. | APT (Ubuntu 26.04) · source | [GPL-3.0-or-later](https://github.com/spencernorton/norvi-os/blob/main/LICENSE) |
 | **[Indigo](https://github.com/spencernorton/indigo)** | A Nintendo GameCube homebrew launcher based on Swiss, with a box art library. | [SD card setup by boot device](https://norvitech.com/indigo/guide/install/) | [GPL-2.0-or-later](https://github.com/spencernorton/indigo/blob/main/LICENSE) |
 | **[Road Track](https://github.com/spencernorton/roadtrack)** | Running costs, vehicle finance and printable reports for LubeLogger. | Docker Compose · source | [MIT](https://github.com/spencernorton/roadtrack/blob/main/LICENSE) |
+| **[Nighthawk Omada Shim](https://github.com/spencernorton/nighthawk-omada-shim)** | Adopt NETGEAR Nighthawk RS700/RS700S Wi-Fi 7 APs (stock SOAP/HTTPS or custom SSH firmware) and OpenWrt APs in TP-Link Omada Controller. | [Docker Compose · GHCR](https://norvitech.com/nighthawk-omada-shim/#install) | [Apache-2.0](https://github.com/spencernorton/nighthawk-omada-shim/blob/main/LICENSE) |
+| **[Netgear RS700S Firmware](https://github.com/spencernorton/netgear-rs700s-firmware)** | Open-source additive firmware overlay, PKGTB repacker and TLS-pinned flasher adding 802.1Q VLANs, MAC steering, hardened Dropbear SSH and LLDP to RS700S APs. | [Docker build & flash guide](https://norvitech.com/netgear-rs700s-firmware/#install) | [Apache-2.0](https://github.com/spencernorton/netgear-rs700s-firmware/blob/main/LICENSE) |
 
 Each product’s README is its installation guide. Release packages, source builds,
 container images and console builds have different requirements; follow the
@@ -85,5 +87,7 @@ The whole suite, with links to every product, lives at
   <a href="https://github.com/spencernorton/norvi-os">NorviOS</a> ·
   <a href="https://github.com/spencernorton/indigo">Indigo</a> ·
   <a href="https://github.com/spencernorton/roadtrack">Road Track</a> ·
+  <a href="https://github.com/spencernorton/nighthawk-omada-shim">Nighthawk Omada Shim</a> ·
+  <a href="https://github.com/spencernorton/netgear-rs700s-firmware">Netgear RS700S Firmware</a> ·
   <a href="https://norvitech.com">norvitech.com</a>
 </p>
