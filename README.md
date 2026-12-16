@@ -28,6 +28,7 @@ Each product documents its capture sources and offers still images.
 |---|---|---|---|
 | **[Helios](https://github.com/spencernorton/helios)** | A native Linux desktop for Claude Code, Codex and other coding agents, with approvals, browser previews and Git review. | [Ubuntu 26.04 and source install](https://norvitech.com/helios/install/) | [MIT](https://github.com/spencernorton/helios/blob/main/LICENSE) |
 | **[Apsis Messenger](https://github.com/spencernorton/apsis-messenger)** | Native GTK4 Telegram client for the Linux desktop with secret chats, calls, topics, Mini Apps, and privacy routing. | APT (Ubuntu 26.04) · source | [GPL-3.0-or-later](https://github.com/spencernorton/apsis-messenger/blob/main/COPYING) |
+| **[Mailbox](https://github.com/spencernorton/mailbox)** | A native mail and calendar app for the Linux desktop that finds the best time for every meeting. | APT (Ubuntu 26.04) · source | [GPL-3.0-or-later](https://github.com/spencernorton/mailbox/blob/main/LICENSE) |
 | **[DH-Waypoint](https://github.com/spencernorton/DH-Waypoint)** | A self-hosted BitTorrent DHT crawler and Torznab indexer for the \*arr stack. | Docker Compose · source | [MIT](https://github.com/spencernorton/DH-Waypoint/blob/main/LICENSE) |
 | **[Armiger](https://github.com/spencernorton/armiger)** | Local ONNX classification and enrichment for torrent and media metadata, with Bitmagnet and Rats Search integrations. | [Armiger and Armiger Ultra model options](https://norvitech.com/armiger/) | [Apache-2.0](https://github.com/spencernorton/armiger/blob/main/LICENSE) |
 | **[Arrmes](https://github.com/spencernorton/arrmes)** | Local tool calling and verification for Sonarr, Radarr, qBittorrent and other self-hosted media services. | [Supported services and local setup](https://norvitech.com/arrmes/) | [MIT](https://github.com/spencernorton/arrmes/blob/main/LICENSE) |
@@ -78,6 +79,7 @@ The whole suite, with links to every product, lives at
 <p align="center">
   <a href="https://github.com/spencernorton/helios">Helios</a> ·
   <a href="https://github.com/spencernorton/apsis-messenger">Apsis Messenger</a> ·
+  <a href="https://github.com/spencernorton/mailbox">Mailbox</a> ·
   <a href="https://github.com/spencernorton/DH-Waypoint">DH-Waypoint</a> ·
   <a href="https://github.com/spencernorton/armiger">Armiger</a> ·
   <a href="https://github.com/spencernorton/arrmes">Arrmes</a> ·
